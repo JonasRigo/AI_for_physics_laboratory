@@ -1,0 +1,12 @@
+https://arxiv.org/html/2108.09575v3#A5
+
+We calculate the finite difference (FD) derivative of a function f via,
+
+where h is the FD value. The FD derivative is connected to the definition of the derivative by taking the limit, \frac{\partial f}{\partial x}=\lim_{h\to 0}D_{h}[f](x) .
+
+In practice we compute FD derivatives for a set of finite \{h_{i}\} , and check for convergence. However, care must be taken due to the trade-off between round-off and truncation errors [ 39 ] . The truncation error arises due to the finite h>0 , which is required for the numerical evaluation of D_{h}[f](x) , and which would diminish in the formal limit h\rightarrow 0 . However for very small h , the difference in the function evaluations for f(x) and f(x+h) cannot be distinguished numerically due to inevitable round-off errors in any finite precision arithmetic. This leads to increasing errors as h\rightarrow 0 .
+
+We quantify the FD error as,
+
+This quantity is plotted in Fig. 7 for the derivative of the AIM impurity occupation with respect to the impurity interaction, \partial_{U}\langle\hat{n}\rangle_{H_{N},\bar{\beta}} . We have used the \partial NRG derivative as the true value of \frac{\partial f}{\partial x} in Eq. ( 32 ).
+Fig. 7 shows rather typical behavior, with truncation errors dominating at large h and round-off errors dominating at small h , with a stability plateau in between where the derivative should be evaluated. However, comparison of the upper and lower panels (which correspond to model parameters U=10^{-2} and U=10^{2} respectively), demonstrates an important limitation of FD differentiation: the optimal h is not fixed but depends on input model parameters. Reliable results therefore require such a convergence analysis for each new set of model parameters and for each new derivative. This becomes computationally costly. The situation becomes significantly worse when considering higher-order derivatives.

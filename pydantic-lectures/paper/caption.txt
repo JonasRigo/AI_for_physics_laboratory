@@ -1,0 +1,3 @@
+https://arxiv.org/html/2108.09575v3#S5.F1
+
+Figure 1: Ground state energy E_{N;0} of the AIM (green line) and its normalized derivative \partial_{U}E_{N;0}/\nu_{0} obtained by \partial NRG (blue line) and by FD (red circles) for iteration N=5 (top panel) and N=40 (bottom panel). Results plotted as a function of U , with \epsilon=-U/2 and constant J\equiv 8V^{2}/U=0.3 . We define \nu_{0}=\partial_{U}E_{N;0}|_{U\rightarrow 0} as the derivative in the limit U\to 0 .

@@ -1,0 +1,15 @@
+pydantic-ai-slim[openai,openrouter,duckduckgo,mcp,cli]==2.75.0
+pydantic-ai-harness==0.75.0
+pydantic==2.13.4
+mcp==2.3.0
+qdrant-client==1.20.0
+numpy==2.4.4
+scipy==1.17.1
+h5py==3.16.0
+matplotlib==3.10.8
+jupyterlab==4.6.6
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+beautifulsoup4>=4.12,<5
+jupyterlab-rise==0.43.1
